@@ -1,0 +1,26 @@
+/* CSS Custom Properties for site color palette */
+:root{
+  --color-primary: #003135;       /* deep teal */
+  --color-primary-600: #024950;   /* darker teal */
+  --color-accent: #964734;        /* warm terracotta */
+  --color-teal: #0FA4AF;          /* bright teal */
+  --color-teal-100: #AFDDE5;      /* soft teal (light) */
+
+  /* complementary utility colors */
+  --color-on-primary: #ffffff;
+  --color-muted: rgba(2, 73, 80, 0.7);
+  --gradient-hero: linear-gradient(135deg, var(--color-teal-100) 0%, rgba(175,221,229,0.12) 50%, rgba(150,71,52,0.06) 100%);
+}
+
+/* Utility palette classes for quick preview/use */
+.palette { display: flex; gap: 8px; align-items: center; }
+.palette .swatch { width: 64px; height: 64px; border-radius: 8px; box-shadow: 0 6px 18px rgba(2,49,53,0.08); display:flex; align-items:center; justify-content:center; color:var(--color-on-primary); font-weight:700 }
+.palette .swatch.light { color: var(--color-primary) }
+
+.bg-primary { background: var(--color-primary); color: var(--color-on-primary); }
+.bg-primary-600 { background: var(--color-primary-600); color: var(--color-on-primary); }
+.bg-accent { background: var(--color-accent); color: var(--color-on-primary); }
+.bg-teal { background: var(--color-teal); color: var(--color-on-primary); }
+.bg-teal-100 { background: var(--color-teal-100); color: var(--color-primary); }
+
+.gradient-hero { background: var(--gradient-hero); }
